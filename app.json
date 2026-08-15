@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Expo UI Menu Checkmark Repro",
+    "slug": "expo-ui-menu-checkmark-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.expouimenurepro"
+    },
+    "android": {
+      "package": "com.example.expouimenurepro"
+    }
+  }
+}

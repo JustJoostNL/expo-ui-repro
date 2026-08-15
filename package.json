@@ -1,0 +1,19 @@
+{
+  "name": "expo-ui-menu-checkmark-repro",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo run:ios",
+    "android": "expo run:android",
+    "prebuild": "expo prebuild"
+  },
+  "dependencies": {
+    "@expo/ui": "57.0.7",
+    "expo": "57.0.9",
+    "expo-status-bar": "57.0.0",
+    "react": "19.2.3",
+    "react-native": "0.86.0"
+  }
+}
